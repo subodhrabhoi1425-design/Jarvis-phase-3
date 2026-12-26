@@ -1,5 +1,5 @@
 
-                                                       ##Introdicing our new Jarvis
+# Introdicing our new Jarvis
 
 
 This is what our jarvis can do :
@@ -37,11 +37,10 @@ This is what our jarvis can do :
 
 16. And many other things he can do for you 
 
-                       
 
-
-                                  for running jarvis in your PC you need the python 3.12/3.13' s and version like 
-                                                    for e.g    3.12.1/3.12.4/3.12.8 or 3.13.2/3.13.9/3.13.4/ , etc
+    for running jarvis in your PC you need the python 3.12/3.13' s and version like 
+                                                  
+    for e.g    3.12.1/3.12.4/3.12.8 or 3.13.2/3.13.9/3.13.4/ , etc
 
 
    For its installation follow the given steps :
@@ -53,9 +52,18 @@ This is what our jarvis can do :
   3 open the extracted file in your code editor
 
   4 then in your code editor's terminal run these commands :
-                     pip install -r requirements.txt     --wait until the all libraries install
-            
-                   python jarvis .py    or   directly click the run_jarvis file from the extracted fie 
+                    
+                     pip install -r requirements.txt
+ 
+  wait until the libraries to install
+  
+  Then run the following command:
+                                                        
+                                  python jarvis .py   
+
+
+
+### Then enjoy doing your work with Jarvis
 
 
 
